@@ -17,6 +17,7 @@ Main causes for cache misses:
 Still causing problems in UE4:
 
   - `PROJECT_COPYRIGHT_STRING`, `PROJECT_PRODUCT_NAME` etc. are specified in the commandline, preventing from sharing the cache between projects sharing the same engine; ignoring this issue for now
+  - `{gamename}/Intermediate/Build/Win64/{gamename}/...` is referenced in the commandline, making it particularly hard to share cache across projects.
 
 #### Preprocessed output mismatch
 
