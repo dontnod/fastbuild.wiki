@@ -1,4 +1,10 @@
-### Fastbuild: improve cache hits
+## Fastbuild: improve cache hits
+
+### Directories to watch
+
+  - `/c/Program\ Files\ \(x86\)/Windows\ Kits/10/include` (may contain 10.0.14393.0 or 10.0.16299.0)
+
+### Cache misses
 
 Cache format:
 
